@@ -7,3 +7,7 @@ Fritzing
 QCAD
 QtProject
 neofetch
+
+# Other programs also write here. Only fish belongs in the repo.
+/fish/.config/*
+!/fish/.config/fish/
