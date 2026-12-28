@@ -20,7 +20,6 @@ Each top-level folder is a Stow package that can be installed on its own.
 |---|---|
 | `fish_prompt` | Two-line prompt with user, host, folder and active Python environment |
 | `bwh` | Bitwarden helper: find, copy, add and change tokens, and make an encrypted backup |
-| `git_switch` | Changes a repo's remote from my old GitHub name (`eric1980`) to `fornstedt` |
 
 ### Git aliases
 
