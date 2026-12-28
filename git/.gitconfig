@@ -4,6 +4,7 @@
 [core]
   autocrlf = input
   safecrlf = warn
+	excludesfile = /Users/eric/.gitignore_global
   editor = nano
 [push]
   default = simple
@@ -17,3 +18,15 @@
   ll = log --pretty=onelinedate --graph -n30 --all
   logg = log --oneline --graph --decorate -n30
   loggg = log --oneline --graph --decorate -n30 --all
+[commit]
+	gpgsign = false
+[difftool "sourcetree"]
+	cmd = opendiff \"$LOCAL\" \"$REMOTE\"
+	path = 
+[mergetool "sourcetree"]
+	cmd = /Users/eric/Applications/Sourcetree.app/Contents/Resources/opendiff-w.sh \"$LOCAL\" \"$REMOTE\" -ancestor \"$BASE\" -merge \"$MERGED\"
+	trustExitCode = true
+[maintenance]
+	repo = /Users/eric/repositories/reg_calc
+[gpg]
+	program = gpg1
