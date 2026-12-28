@@ -11,3 +11,6 @@ neofetch
 # Other programs also write here. Only fish belongs in the repo.
 /fish/.config/*
 !/fish/.config/fish/
+
+# Written by fish itself, and different on each computer
+/fish/.config/fish/fish_variables*

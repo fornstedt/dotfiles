@@ -11,7 +11,7 @@ Each top-level folder is a Stow package that can be installed on its own.
 | Package | Files | What it is |
 |---|---|---|
 | `fish` | `~/.config/fish/` | Shell settings, prompt, colours, completions and functions |
-| `git` | `~/.gitconfig` | Name, aliases and defaults for Git |
+| `git` | `~/.gitconfig`, `~/.gitignore_global` | Name, aliases and defaults for Git, and files to ignore in all repos |
 | `macos` | `~/.screenrc` | More scrollback in `screen` |
 
 ### Fish functions
@@ -38,7 +38,7 @@ Each top-level folder is a Stow package that can be installed on its own.
    brew install stow fish pyenv jq
    ```
 
-   `config.fish` starts `pyenv`, so fish shows errors if it is missing. `bwh` needs `jq` and the [Bitwarden CLI](https://bitwarden.com/help/cli/) (`bw`).
+   `pyenv` is optional: `config.fish` only starts it if it is installed. `bwh` needs `jq` and the [Bitwarden CLI](https://bitwarden.com/help/cli/) (`bw`).
 
 2. Clone the repo:
 
@@ -109,8 +109,8 @@ The folder name and the backup location are set at the top of [`bwh.fish`](fish/
 ## Good to know
 
 - **No secrets in this repo.** Tokens belong in Bitwarden. Add files by name rather than with `git add .`, and check `git status` before committing.
-- `fish_variables` is written by fish itself. Never store a token with `set -U`, because it ends up in that file.
-- `.gitconfig` points to `~/.gitignore_global` and `~/.stCommitMsg`, which are not in the repo, and has some paths that only work for the user `eric`.
+- `fish_variables` is written by fish itself and is not in the repo. Put settings that should follow along in `config.fish`, with `set -g` instead of `set -U`.
+- `.gitconfig` has settings for Sourcetree, and a `[maintenance]` path that only exists on my old MacBook Pro. They do no harm on other computers.
 
 ## License
 

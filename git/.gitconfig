@@ -4,7 +4,7 @@
 [core]
   autocrlf = input
   safecrlf = warn
-	excludesfile = /Users/eric/.gitignore_global
+	excludesfile = ~/.gitignore_global
   editor = nano
 [push]
   default = simple
@@ -24,7 +24,7 @@
 	cmd = opendiff \"$LOCAL\" \"$REMOTE\"
 	path = 
 [mergetool "sourcetree"]
-	cmd = /Users/eric/Applications/Sourcetree.app/Contents/Resources/opendiff-w.sh \"$LOCAL\" \"$REMOTE\" -ancestor \"$BASE\" -merge \"$MERGED\"
+	cmd = \"$HOME/Applications/Sourcetree.app/Contents/Resources/opendiff-w.sh\" \"$LOCAL\" \"$REMOTE\" -ancestor \"$BASE\" -merge \"$MERGED\"
 	trustExitCode = true
 [maintenance]
 	repo = /Users/eric/repositories/reg_calc
